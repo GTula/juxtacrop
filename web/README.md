@@ -32,6 +32,10 @@ node server.mjs --port 4300
 
 Use a local HTTP server rather than opening `index.html` through `file://`. Any static host that serves ES modules and the included assets can serve this project.
 
+## Pitch mode
+
+Open `/pitch/` (or add `?pitch` to the URL) to present the story live. Paragraphs, header and footer are hidden; each chapter headline stays fixed while the map animates. Use the ‹ › buttons (bottom right), → / Space / PageDown (presentation clickers) for the next stop, ← / PageUp to go back, F for fullscreen. The 11 stops follow the final script and are defined in `pitch.js`; in this mode the screens are in Spanish, the farmer is called Juan and the map hides its catalog, timeline and flying crop cards so the screen only accompanies the speakers. The video stop plays `assets/pitch-demo.mp4` if it exists, otherwise the full-quality render of the 30-second film (`assets/juxtacrop-pitch-hq.mp4`). The video waits on its poster: click it or press K to start, and again to pause.
+
 ## Experience
 
 - A realistic NASA Earth texture, South America / Uruguay / Río Negro outlines and a continuous descent through layered Esri World Imagery tiles (country, region, local, field).

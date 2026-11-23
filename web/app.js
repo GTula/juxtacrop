@@ -54,6 +54,8 @@ addEventListener('hashchange',requestUpdate);
 new ResizeObserver(remeasure).observe(document.querySelector('.journey-content'));
 addEventListener('motionchange',requestUpdate);
 document.fonts.ready.then(remeasure);
+// Live presentation: /pitch/ or ?pitch turns the journey into keyboard-driven stops.
+if(document.documentElement.classList.contains('pitch-mode'))import('./pitch.js').then(({initPitch})=>initPitch(()=>anchors));
 import('./scene.js').then(({initOrbit})=>{
   renderScene=initOrbit(stage);
   stage.classList.toggle('no-webgl',!renderScene);update(smoothScroll);
